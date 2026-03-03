@@ -148,6 +148,7 @@ Before running, ensure the following parameters are updated in your notebooks/sc
 - 🔄 **Idempotency**: Robust checkpointing ensures the stream recovers without data loss or duplication.
 - 📈 **Real-time Visualization**: Dashboards automatically refresh as new transaction batches are processed.
 ---
+![7eef233e04e48abad3f5](https://github.com/user-attachments/assets/50c873cb-0374-42ad-bd93-fad8aa6ff938)
 
 ## 👤 Author
 
